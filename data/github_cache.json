@@ -1,0 +1,39 @@
+{
+  "release_repo": "fermix-lang/fermix",
+  "latest_release_tag": "v1.0.0-beta.2",
+  "fetched_at": "2026-12-27",
+  "upstream_prs": [
+    {
+      "repo": "leanprover-community/mathlib4",
+      "number": 44798,
+      "url": "https://github.com/leanprover-community/mathlib4/pull/44798",
+      "title": "style(Order/Heyting): rename inf_himp to inf_himp_self",
+      "merge_method": "bors",
+      "merged_date": null
+    },
+    {
+      "repo": "leanprover-community/mathlib4",
+      "number": 44634,
+      "url": "https://github.com/leanprover-community/mathlib4/pull/44634",
+      "title": "refactor(RingTheory/Ideal): deprecate Ideal.mul_eq_inf_of_coprime",
+      "merge_method": "bors",
+      "merged_date": null
+    },
+    {
+      "repo": "ibireme/yyjson",
+      "number": 339,
+      "url": "https://github.com/ibireme/yyjson/pull/339",
+      "title": "Fix incremental read skipping past end on split UTF-8 when YYJSON_DISABLE_UTF8_VALIDATION is enabled",
+      "merge_method": "github_merge",
+      "merged_date": "2026-12-19"
+    },
+    {
+      "repo": "ludocode/mpack",
+      "number": 132,
+      "url": "https://github.com/ludocode/mpack/pull/132",
+      "title": "Fix mpack_expect_str_match() on non-ASCII strings with signed char",
+      "merge_method": "github_merge",
+      "merged_date": "2026-12-25"
+    }
+  ]
+}

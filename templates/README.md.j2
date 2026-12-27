@@ -1,0 +1,110 @@
+<!-- AUTO-GENERATED FILE — DO NOT EDIT DIRECTLY. -->
+<!-- Source: data/profile.toml + data/aixiv_cache.json + data/github_cache.json -->
+<!-- Regenerate with: uv run python scripts/profile_manager.py render -->
+
+# {{ profile.name_zh }}（{{ profile.name_en }} · {{ profile.alias_zh }}）
+
+[ORCID: {{ profile.orcid }}](https://orcid.org/{{ profile.orcid }}) · [博客]({{ profile.blog_url }}) · [{{ profile.email }}](mailto:{{ profile.email }}) · [论文 DOI 目录](#doi-catalog) · [English](#english)
+
+主要做 Lean 4 形式化工具链、Fermix 系统语言与内核实验，以及带 DOI 归档的自动化研究记录。代码、证明与审阅记录分散在各自仓库，本页只作索引。
+
+## 主要项目
+
+### [Qedium](https://github.com/Qedium) — Lean 4 工具链
+
+- [lean-init-ide](https://github.com/Qedium/lean-init-ide)：浏览器端 Lean 4 环境，含 Web Worker LSP 与按需加载 Mathlib 4（[演示](https://criticalthinking.de5.net/) · [备用](https://lean-init-ide.pages.dev) · [DOI](https://doi.org/10.5281/zenodo.25445877)）。
+- [lean4-wasm](https://github.com/Qedium/lean4-wasm)：Lean 4 的 WebAssembly 构建与运行时。
+- [lean-techcore](https://github.com/Qedium/lean-techcore)：经 `nanoda` 核验的纯 `Init` 核心库[^1]。
+
+### [fermix-lang](https://github.com/fermix-lang) — 语言与运行时
+
+- [fermix](https://github.com/fermix-lang/fermix)：当前发行标签 `{{ latest_release_tag }}`，采用 `"FMX1"` ABI（[DOI](https://doi.org/10.5281/zenodo.25446058)）。
+- [fermix-formal](https://github.com/fermix-lang/fermix-formal)：与语言实现对应的 Lean 4 形式化规格与证明。
+- [fermix-wheels](https://github.com/fermix-lang/fermix-wheels)：纯 Fermix 编写的系统基建轮子库。
+- [fermix-os](https://github.com/fermix-lang/fermix-os)：基于 Fermix 的裸机 `x86_64` 操作系统内核实验。
+
+### 研究归档与独立项目
+
+- [aixiv-research](https://github.com/{{ profile.ssot_repo }})：论文归档、自动化核验脚本与许可证形式化记录（当前归档 {{ aixiv_paper_count }} 篇，其中 {{ aixiv_doi_count }} 篇含 Zenodo DOI；[方法论 DOI](https://doi.org/10.5281/zenodo.25470295) · [许可证 DOI](https://doi.org/10.5281/zenodo.25470287)）[^3]。
+- [mahler32](https://github.com/3y3y3y-huaiji/mahler32)：独立研究仓库（`aiXiv:2611.03037` · [DOI](https://doi.org/10.5281/zenodo.24491264)）。
+
+## 已合并的上游 PR
+
+仅收录经过核验并确认合并的外部仓库 PR[^2]。
+
+| PR | 状态 | 改动摘要 |
+| --- | --- | --- |
+{% for pr in upstream_prs %}| [{{ pr.repo }}#{{ pr.number }}]({{ pr.url }}) | {{ pr.status_label }} | {{ pr.title_cell }} |
+{% endfor %}
+
+## 协作与治理
+
+涉及仓库约定、文档审阅与许可边界的记录均保留在对应仓库：
+
+- **Doc Tavern**[^4]：[规则原文（v4.1 SSOT）](https://github.com/fermix-lang/.github/blob/main/governance/doc-tavern/README.md) · [Qedium 审阅归档](https://github.com/Qedium/lean-init-ide/discussions/categories/doc-tavern-%E6%96%87%E6%A1%A3%E9%85%92%E9%A6%86) · [fermix 讨论记录](https://github.com/fermix-lang/fermix/discussions)
+- **代理与许可文件**：[`aixiv-research/AGENTS.md`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/main/AGENTS.md) · [`LICENSE.md`（Open Ladder）](https://github.com/androidpoeple-research-bot/aixiv-research/blob/main/LICENSE.md) · [`OpenLadderDeontic.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/main/docs/license/OpenLadderDeontic.lean)
+
+本页由脚本自动渲染维护，最近同步日期：`{{ synced_date }}`[^5]。
+
+<a id="doi-catalog"></a>
+<details>
+<summary><strong>全部归档论文 / Full DOI Catalog（共 {{ doi_catalog | length }} 篇）</strong></summary>
+
+| 论文 / Paper | 日期 / Date | DOI |
+| --- | --- | --- |
+{% for paper in doi_catalog %}| {{ paper.title_cell }} | {{ paper.date_cell }} | {{ paper.doi_cell }} |
+{% endfor %}
+
+</details>
+
+<a id="english"></a>
+<details>
+<summary><strong>English</strong></summary>
+
+## English
+
+I work on Lean 4 tooling, the Fermix systems language and kernel experiments, and DOI-archived research notes. Code, proofs, and review logs stay in their respective repositories; this page only indexes them.
+
+### [Qedium](https://github.com/Qedium) — Lean 4 Tooling
+
+- [lean-init-ide](https://github.com/Qedium/lean-init-ide): Browser-based Lean 4 environment with Web Worker LSP and on-demand Mathlib 4 ([demo](https://criticalthinking.de5.net/) · [backup](https://lean-init-ide.pages.dev) · [DOI](https://doi.org/10.5281/zenodo.25445877)).
+- [lean4-wasm](https://github.com/Qedium/lean4-wasm): WebAssembly build and runtime for Lean 4.
+- [lean-techcore](https://github.com/Qedium/lean-techcore): Pure-`Init` core library checked by `nanoda`[^1].
+
+### [fermix-lang](https://github.com/fermix-lang) — Language and Runtime
+
+- [fermix](https://github.com/fermix-lang/fermix): Latest release `{{ latest_release_tag }}`, `"FMX1"` ABI ([DOI](https://doi.org/10.5281/zenodo.25446058)).
+- [fermix-formal](https://github.com/fermix-lang/fermix-formal): Lean 4 specifications and proofs tracking the implementation.
+- [fermix-wheels](https://github.com/fermix-lang/fermix-wheels): Pure-Fermix systems infrastructure wheels.
+- [fermix-os](https://github.com/fermix-lang/fermix-os): Bare-metal `x86_64` OS kernel experiments in Fermix.
+
+### Research Archive and Standalone
+
+- [aixiv-research](https://github.com/{{ profile.ssot_repo }}): Archived papers ({{ aixiv_paper_count }} entries total, {{ aixiv_doi_count }} with Zenodo DOIs in the [shared DOI catalog](#doi-catalog)), verification scripts, and formalized license records ([methodology DOI](https://doi.org/10.5281/zenodo.25470295) · [license DOI](https://doi.org/10.5281/zenodo.25470287))[^3].
+- [mahler32](https://github.com/3y3y3y-huaiji/mahler32): Standalone research repository (`aiXiv:2611.03037` · [DOI](https://doi.org/10.5281/zenodo.24491264)).
+
+### Merged Upstream PRs
+
+Only verified, merged external PRs are listed[^2].
+
+| PR | Status | Summary |
+| --- | --- | --- |
+{% for pr in upstream_prs %}| [{{ pr.repo }}#{{ pr.number }}]({{ pr.url }}) | {{ pr.status_label }} | {{ pr.title_cell }} |
+{% endfor %}
+
+### Working Rules
+
+Repository conventions, review logs, and license boundaries live next to the work:
+
+- **Doc Tavern**[^4]: [SSOT (v4.1)](https://github.com/fermix-lang/.github/blob/main/governance/doc-tavern/README.md) · [Qedium archive](https://github.com/Qedium/lean-init-ide/discussions/categories/doc-tavern-%E6%96%87%E6%A1%A3%E9%85%92%E9%A6%86) · [fermix discussions](https://github.com/fermix-lang/fermix/discussions)
+- **Agent & license files**: [`aixiv-research/AGENTS.md`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/main/AGENTS.md) · [`LICENSE.md` (Open Ladder)](https://github.com/androidpoeple-research-bot/aixiv-research/blob/main/LICENSE.md) · [`OpenLadderDeontic.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/main/docs/license/OpenLadderDeontic.lean)
+
+Generated from repository data; last synced `{{ synced_date }}`[^5].
+
+</details>
+
+[^1]: `lean-techcore` 仅依赖 Lean 4 的 `Init`，不依赖 Mathlib，并通过独立检查器 `nanoda` 核验。
+[^2]: `mathlib4` 使用 Bors 合并队列，GitHub API 的 `merged_at` 可能为空；同步脚本仅在 `merged_at != null`，或白名单仓库存在 `mathlib-bors[bot]` 合并确认记录时才收录。
+[^3]: `LicenseRef-Open-Ladder-2026-12-26` 为源码可见（Source-Available）许可，不是 OSI 认证的开源许可证；`docs/license/OpenLadderDeontic.lean` 在 2026-12-27 快照中含 13 条定理，无代码级 `sorry`、`axiom` 或 `native_decide`。
+[^4]: Doc Tavern 是用于核查文档声明、代码一致性与边界条件的多角色审阅流程；原文与历史讨论均放在对应组织仓库中。
+[^5]: 页面内容由 `data/`、`templates/README.md.j2` 与 `scripts/profile_manager.py` 生成；`fermix` 发行标签、论文目录与上游 PR 状态通过定时任务同步，未合并 PR 不列入首页，动态字段以最近一次同步日期为准。

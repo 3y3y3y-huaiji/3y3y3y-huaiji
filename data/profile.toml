@@ -1,0 +1,63 @@
+# Single Source of Truth (SSOT) for stable metadata and curated allowlists.
+# Volatile values (release tags, paper counts, DOIs, PR statuses) are synced
+# into data/aixiv_cache.json and data/github_cache.json — never hardcoded here.
+
+[profile]
+name_zh = "苏铭楷"
+name_en = "MingKai Su"
+handle = "3y3y3y-huaiji"
+alias_zh = "安卓人"
+orcid = "0009-0008-2312-6913"
+email = "sumingkai1@outlook.com"
+blog_url = "https://blog.sumingkai.de5.net/"
+blog_label = "blog.sumingkai.de5.net"
+ssot_repo = "androidpoeple-research-bot/aixiv-research"
+ssot_branch = "main"
+primary_release_repo = "fermix-lang/fermix"
+bors_repos = ["leanprover-community/mathlib4"]
+
+# Repositories excluded when running the non-publishing PR discovery probe.
+search_exclude_owners = [
+  "3y3y3y-huaiji",
+  "Qedium",
+  "fermix-lang",
+  "androidpoeple-research-bot",
+  "androidpoeple-agent-bot",
+]
+
+# Offline CI denylist checked across generated README.md (and key templates/config).
+retired_denylist = [
+  "RH Triage Board",
+  "miniz#430",
+  "mjson#83",
+  "MicrosoftRewardsWebsite",
+  "AUTO:",
+  "我既不是科班工程师",
+  "AI 是无状态函数",
+  "3y3y3y-huaiji/3y3y3y-huaiji/discussions",
+]
+
+[[standalone_papers]]
+slug = "mahler32"
+title = "Mahler 3/2 Recursion: Symbolic Exclusion Intervals and p-adic Obstructions"
+date = "2026-11"
+aixiv_id = "2611.03037"
+zenodo_doi = "10.5281/zenodo.24491264"
+url = "https://github.com/3y3y3y-huaiji/mahler32"
+
+# Curated external upstream PR allowlist (verified live via REST API during `sync`).
+[[upstream_prs]]
+repo = "leanprover-community/mathlib4"
+number = 44798
+
+[[upstream_prs]]
+repo = "leanprover-community/mathlib4"
+number = 44634
+
+[[upstream_prs]]
+repo = "ibireme/yyjson"
+number = 339
+
+[[upstream_prs]]
+repo = "ludocode/mpack"
+number = 132

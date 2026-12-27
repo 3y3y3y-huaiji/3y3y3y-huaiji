@@ -1,0 +1,207 @@
+{
+  "ssot_repo": "androidpoeple-research-bot/aixiv-research",
+  "ssot_branch": "main",
+  "fetched_at": "2026-12-27",
+  "papers": [
+    {
+      "slug": "2026-12-anti-ramsey-partition-exact",
+      "title": "Exact Anti-Ramsey Partition Number ar*(7) = 17",
+      "date": "2026-12",
+      "aixiv_id": "2612.09094",
+      "zenodo_doi": "10.5281/zenodo.25565919",
+      "repository_url": null
+    },
+    {
+      "slug": "2026-12-ar8-exact-37",
+      "title": "Exact Anti-Ramsey Partition Number ar*(8) = 37",
+      "date": "2026-12",
+      "aixiv_id": "2612.10260",
+      "zenodo_doi": null,
+      "repository_url": null
+    },
+    {
+      "slug": "2026-12-bidistinct-abelian-terraces",
+      "title": "Bi-Distinct Directed Terraces in Finite Abelian Groups",
+      "date": "2026-12",
+      "aixiv_id": null,
+      "zenodo_doi": null,
+      "repository_url": null
+    },
+    {
+      "slug": "2026-12-bootstrap-sos-lean4",
+      "title": "Zero-Float Hankel-SOS Bootstrap Certificates (QM & Matrix Models)",
+      "date": "2026-12",
+      "aixiv_id": null,
+      "zenodo_doi": null,
+      "repository_url": null
+    },
+    {
+      "slug": "2026-12-chaotic-flows-sos-lean4",
+      "title": "Formal Sum-of-Squares Certificates for Chaotic Flows",
+      "date": "2026-12",
+      "aixiv_id": "2612.03474",
+      "zenodo_doi": "10.5281/zenodo.25568374",
+      "repository_url": null
+    },
+    {
+      "slug": "2026-12-coloring-channel-sunflower-t4",
+      "title": "Settling the t=4 Uniform Sunflower Conjecture for Coloring Channels",
+      "date": "2026-12",
+      "aixiv_id": null,
+      "zenodo_doi": null,
+      "repository_url": "https://github.com/androidpoeple-research-bot/aixiv-research/tree/main/papers/2026-12-coloring-channel-sunflower-t4"
+    },
+    {
+      "slug": "2026-12-dicyclic-parity-obstruction",
+      "title": "Parity Obstruction for Dicyclic Replica Partition Functions",
+      "date": "2026-12",
+      "aixiv_id": null,
+      "zenodo_doi": null,
+      "repository_url": null
+    },
+    {
+      "slug": "2026-12-double-mycielskian-classification",
+      "title": "1-Mono-2-Colorability of Double Generalized Mycielskians",
+      "date": "2026-12",
+      "aixiv_id": null,
+      "zenodo_doi": null,
+      "repository_url": "https://github.com/androidpoeple-research-bot/aixiv-research/tree/main/papers/2026-12-double-mycielskian-classification"
+    },
+    {
+      "slug": "2026-12-ecdlp-structural-obstructions",
+      "title": "Sharp Structural Obstructions in Subexponential ECDLP Algorithms",
+      "date": "2026-12-20",
+      "aixiv_id": "2612.07816",
+      "zenodo_doi": "10.5281/zenodo.25570882",
+      "repository_url": "https://github.com/androidpoeple-research-bot/aixiv-research/tree/main/papers/2026-12-ecdlp-structural-obstructions"
+    },
+    {
+      "slug": "2026-12-frustrated-magnets-sos-lean4",
+      "title": "Exact Rational SOS Certificates for Frustrated Magnets",
+      "date": "2026-12",
+      "aixiv_id": "2612.03473",
+      "zenodo_doi": null,
+      "repository_url": null
+    },
+    {
+      "slug": "2026-12-half-duplex-fooling-obstructions",
+      "title": "Obstructions to Half-Duplex Fooling Sets",
+      "date": "2026-12",
+      "aixiv_id": "2612.09085",
+      "zenodo_doi": "10.5281/zenodo.25575109",
+      "repository_url": null
+    },
+    {
+      "slug": "2026-12-icg-odd-maximal-energy",
+      "title": "Exact Maximal Energy of Multi-Prime Even-Omega Integral Circulant Graphs",
+      "date": "2026-12",
+      "aixiv_id": "2612.07499",
+      "zenodo_doi": "10.5281/zenodo.25445831",
+      "repository_url": "https://github.com/androidpoeple-research-bot/aixiv-research/tree/main/papers/2026-12-icg-odd-maximal-energy"
+    },
+    {
+      "slug": "2026-12-integrable-chains-sos-lean4",
+      "title": "Exact Rational Certificates for Classical & Quantum Integrable Chains",
+      "date": "2026-12",
+      "aixiv_id": null,
+      "zenodo_doi": null,
+      "repository_url": null
+    },
+    {
+      "slug": "2026-12-iterated-mycielskian-separation",
+      "title": "Iterated Mycielskians and Triangle-Free Separation",
+      "date": "2026-12",
+      "aixiv_id": "2612.09082",
+      "zenodo_doi": "10.5281/zenodo.25576843",
+      "repository_url": "https://github.com/androidpoeple-research-bot/aixiv-research/tree/main/papers/2026-12-iterated-mycielskian-separation"
+    },
+    {
+      "slug": "2026-12-lrc-chowla-lean4",
+      "title": "Sparse-Pair Dilation Spillover in the Lonely Runner Conjecture",
+      "date": "2026-12",
+      "aixiv_id": "2612.03227",
+      "zenodo_doi": "10.5281/zenodo.25578367",
+      "repository_url": null
+    },
+    {
+      "slug": "2026-12-minimally-noncyclic-carmichael",
+      "title": "Minimally Non-Cyclic Carmichael Numbers (v6)",
+      "date": "2026-12",
+      "aixiv_id": "2612.07860",
+      "zenodo_doi": "10.5281/zenodo.25579596",
+      "repository_url": "https://github.com/androidpoeple-research-bot/aixiv-research/tree/main/papers/2026-12-minimally-noncyclic-carmichael"
+    },
+    {
+      "slug": "2026-12-mycielskian-alternating-odd-cycles",
+      "title": "Alternating Shortest Odd Cycles in Generalized Mycielskians",
+      "date": "2026-12",
+      "aixiv_id": "2612.09079",
+      "zenodo_doi": "10.5281/zenodo.25550061",
+      "repository_url": "https://github.com/androidpoeple-research-bot/aixiv-research/tree/main/papers/2026-12-mycielskian-alternating-odd-cycles"
+    },
+    {
+      "slug": "2026-12-nonabelian-gram-multientropy",
+      "title": "Non-Abelian Dihedral-Gram Multi-Entropy & Dicyclic Bounds",
+      "date": "2026-12",
+      "aixiv_id": "2612.09088",
+      "zenodo_doi": "10.5281/zenodo.25580940",
+      "repository_url": null
+    },
+    {
+      "slug": "2026-12-octal-33-spa",
+      "title": "Unconditional One-Counter SPA Classification for the Partizan Octal Games 0.55:0.33 and 0.53:0.33",
+      "date": "2026-12-27",
+      "aixiv_id": null,
+      "zenodo_doi": null,
+      "repository_url": null
+    },
+    {
+      "slug": "2026-12-partizan-octal-spa",
+      "title": "Unconditional One-Counter Semilinear Automaton Classification for Six Partizan Octal Games",
+      "date": "2026-12",
+      "aixiv_id": "2612.10263",
+      "zenodo_doi": null,
+      "repository_url": null
+    },
+    {
+      "slug": "2026-12-pattern-soliton-sos-lean4",
+      "title": "Exact Rational SOS Certificates for Pattern-Forming & Soliton Lattices (v2)",
+      "date": "2026-12-20",
+      "aixiv_id": "2612.03861",
+      "zenodo_doi": "10.5281/zenodo.25582169",
+      "repository_url": null
+    },
+    {
+      "slug": "2026-12-pi-qecc-bounds",
+      "title": "Exact Telescoping Bounds for Permutation-Invariant QECCs",
+      "date": "2026-12",
+      "aixiv_id": null,
+      "zenodo_doi": null,
+      "repository_url": "https://github.com/androidpoeple-research-bot/aixiv-research/tree/main/papers/2026-12-pi-qecc-bounds"
+    },
+    {
+      "slug": "2026-12-qutrit-eaqecc-lean4",
+      "title": "Ten New Pure Qutrit Entanglement-Assisted Quantum Codes",
+      "date": "2026-12",
+      "aixiv_id": "2612.03230",
+      "zenodo_doi": "10.5281/zenodo.25583171",
+      "repository_url": null
+    },
+    {
+      "slug": "2026-12-triangular-j1j2-hex7",
+      "title": "Exact 2D Bounds for Triangular J1-J2-J3 Heisenberg AF",
+      "date": "2026-12",
+      "aixiv_id": "2612.07486",
+      "zenodo_doi": "10.5281/zenodo.25445808",
+      "repository_url": "https://github.com/androidpoeple-research-bot/aixiv-research/tree/main/papers/2026-12-triangular-j1j2-hex7"
+    },
+    {
+      "slug": "2026-12-upstar-octal-spa",
+      "title": "Unconditional Up-Star Three-State One-Counter SPA Classification for the Partizan Octal Games 0.53:0.31 and 0.55:0.31",
+      "date": "2026-12-25",
+      "aixiv_id": "2612.10639",
+      "zenodo_doi": null,
+      "repository_url": null
+    }
+  ]
+}

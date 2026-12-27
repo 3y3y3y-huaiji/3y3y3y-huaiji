@@ -1,0 +1,97 @@
+name: Sync SSOT
+
+on:
+  schedule:
+    # Weekly Monday 03:23 UTC
+    - cron: "23 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      allow_shrink:
+        description: "Allow >20% cache shrink (manual override)"
+        required: false
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: sync-readme
+  cancel-in-progress: false
+
+jobs:
+  sync-and-verify:
+    name: Sync caches, validate inline, and commit fast-forward
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --locked --dev
+
+      - name: Sync SSOT & GitHub caches (fail-closed)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ALLOW_SHRINK: ${{ inputs.allow_shrink || false }}
+        run: |
+          set -euo pipefail
+          if [ "$ALLOW_SHRINK" = "true" ]; then
+            uv run python scripts/profile_manager.py sync --allow-shrink
+          else
+            uv run python scripts/profile_manager.py sync
+          fi
+          uv run python scripts/profile_manager.py render
+
+      - name: Run full offline validation inline before committing
+        run: |
+          set -euo pipefail
+          uv run ruff check scripts tests
+          uv run ruff format --check scripts tests
+          uv run mypy scripts tests
+          uv run pytest
+          uv run python scripts/profile_manager.py check
+
+      - name: Commit & fast-forward push if changed
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- data/aixiv_cache.json data/github_cache.json README.md; then
+            echo "Already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/aixiv_cache.json data/github_cache.json README.md
+          git commit -m "chore(profile): sync aixiv and GitHub caches"
+          if ! git push origin HEAD:main; then
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
+
+      - name: Read-only upstream PR discovery probe (Step Summary only)
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          {
+            echo "### Candidate External Merged PRs (read-only)"
+            uv run python scripts/profile_manager.py probe-prs
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Non-blocking link & Zenodo API audit
+        continue-on-error: true
+        run: |
+          {
+            echo "### Link Check"
+            uv run python scripts/profile_manager.py check-links --skip-zenodo || true
+            echo "### Zenodo DOI API Check"
+            uv run python scripts/profile_manager.py check-zenodo || true
+          } >> "$GITHUB_STEP_SUMMARY"
