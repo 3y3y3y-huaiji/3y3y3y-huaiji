@@ -28,6 +28,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
 
       - name: Set up uv
         uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5
@@ -60,6 +62,8 @@ jobs:
           uv run python scripts/profile_manager.py check
 
       - name: Commit & fast-forward push if changed
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
           if git diff --quiet -- data/aixiv_cache.json data/github_cache.json README.md; then
@@ -70,10 +74,11 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/aixiv_cache.json data/github_cache.json README.md
           git commit -m "chore(profile): sync aixiv and GitHub caches"
-          if ! git push origin HEAD:main; then
-            git fetch origin main
+          AUTH_HEADER="$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w 0)"
+          if ! git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic ${AUTH_HEADER}" push origin HEAD:main; then
+            git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic ${AUTH_HEADER}" fetch origin main
             git rebase origin/main
-            git push origin HEAD:main
+            git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic ${AUTH_HEADER}" push origin HEAD:main
           fi
 
       - name: Read-only upstream PR discovery probe (Step Summary only)
