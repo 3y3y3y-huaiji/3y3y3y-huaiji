@@ -18,14 +18,14 @@
 
 ### [fermix-lang](https://github.com/fermix-lang) — 语言与运行时
 
-- [fermix](https://github.com/fermix-lang/fermix)：当前发行标签 `v1.0.0-beta.2`，采用 `"FMX1"` ABI（[DOI](https://doi.org/10.5281/zenodo.25446058)）。
+- [fermix](https://github.com/fermix-lang/fermix)：当前发行标签 `v1.0.0-beta.3`，采用 `"FMX1"` ABI（[DOI](https://doi.org/10.5281/zenodo.25446058)）。
 - [fermix-formal](https://github.com/fermix-lang/fermix-formal)：与语言实现对应的 Lean 4 形式化规格与证明。
 - [fermix-wheels](https://github.com/fermix-lang/fermix-wheels)：纯 Fermix 编写的系统基建轮子库。
 - [fermix-os](https://github.com/fermix-lang/fermix-os)：基于 Fermix 的裸机 `x86_64` 操作系统内核实验。
 
 ### 研究归档与独立项目
 
-- [aixiv-research](https://github.com/androidpoeple-research-bot/aixiv-research)：论文归档、自动化核验脚本与许可证形式化记录（当前归档 25 篇，其中 13 篇含 Zenodo DOI；[方法论 DOI](https://doi.org/10.5281/zenodo.25470295) · [许可证 DOI](https://doi.org/10.5281/zenodo.25470287)）[^3]。
+- [aixiv-research](https://github.com/androidpoeple-research-bot/aixiv-research)：论文归档、自动化核验脚本与许可证形式化记录（当前归档 28 篇，其中 14 篇含 Zenodo DOI；[方法论 DOI](https://doi.org/10.5281/zenodo.25470295) · [许可证 DOI](https://doi.org/10.5281/zenodo.25470287)）[^3]。
 - [mahler32](https://github.com/3y3y3y-huaiji/mahler32)：独立研究仓库（`aiXiv:2611.03037` · [DOI](https://doi.org/10.5281/zenodo.24491264)）。
 
 ## 已合并的上游 PR
@@ -46,11 +46,11 @@
 - **Doc Tavern**[^4]：[规则原文（v4.1 SSOT）](https://github.com/fermix-lang/.github/blob/main/governance/doc-tavern/README.md) · [Qedium 审阅归档](https://github.com/Qedium/lean-init-ide/discussions/categories/doc-tavern-%E6%96%87%E6%A1%A3%E9%85%92%E9%A6%86) · [fermix 讨论记录](https://github.com/fermix-lang/fermix/discussions)
 - **代理与许可文件**：[`aixiv-research/AGENTS.md`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/main/AGENTS.md) · [`LICENSE.md`（Open Ladder）](https://github.com/androidpoeple-research-bot/aixiv-research/blob/main/LICENSE.md) · [`OpenLadderDeontic.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/main/docs/license/OpenLadderDeontic.lean)
 
-本页由脚本自动渲染维护，最近同步日期：`2026-12-27`[^5]。
+本页由脚本自动渲染维护，最近同步日期：`2026-12-28`[^5]。
 
 <a id="doi-catalog"></a>
 <details>
-<summary><strong>全部归档论文 / Full DOI Catalog（共 14 篇）</strong></summary>
+<summary><strong>全部归档论文 / Full DOI Catalog（共 15 篇）</strong></summary>
 
 | 论文 / Paper | 日期 / Date | DOI |
 | --- | --- | --- |
@@ -65,6 +65,7 @@
 | [Exact 2D Bounds for Triangular J1-J2-J3 Heisenberg AF](https://aixiv.online/abs/2612.07486) | 2026-12 | [`10.5281/zenodo.25445808`](https://doi.org/10.5281/zenodo.25445808) |
 | [Exact Rational SOS Certificates for Pattern-Forming & Soliton Lattices (v2)](https://aixiv.online/abs/2612.03861) | 2026-12-20 | [`10.5281/zenodo.25582169`](https://doi.org/10.5281/zenodo.25582169) |
 | [Formal Sum-of-Squares Certificates for Chaotic Flows](https://aixiv.online/abs/2612.03474) | 2026-12 | [`10.5281/zenodo.25568374`](https://doi.org/10.5281/zenodo.25568374) |
+| [Exact Rational SOS Certificates for Frustrated Magnets](https://aixiv.online/abs/2612.03473) | 2026-12 | [`10.5281/zenodo.25692779`](https://doi.org/10.5281/zenodo.25692779) |
 | [Ten New Pure Qutrit Entanglement-Assisted Quantum Codes](https://aixiv.online/abs/2612.03230) | 2026-12 | [`10.5281/zenodo.25583171`](https://doi.org/10.5281/zenodo.25583171) |
 | [Sparse-Pair Dilation Spillover in the Lonely Runner Conjecture](https://aixiv.online/abs/2612.03227) | 2026-12 | [`10.5281/zenodo.25578367`](https://doi.org/10.5281/zenodo.25578367) |
 | [Mahler 3/2 Recursion: Symbolic Exclusion Intervals and p-adic Obstructions](https://github.com/3y3y3y-huaiji/mahler32) | 2026-11 | [`10.5281/zenodo.24491264`](https://doi.org/10.5281/zenodo.24491264) |
@@ -87,14 +88,14 @@ I work on Lean 4 tooling, the Fermix systems language and kernel experiments, an
 
 ### [fermix-lang](https://github.com/fermix-lang) — Language and Runtime
 
-- [fermix](https://github.com/fermix-lang/fermix): Latest release `v1.0.0-beta.2`, `"FMX1"` ABI ([DOI](https://doi.org/10.5281/zenodo.25446058)).
+- [fermix](https://github.com/fermix-lang/fermix): Latest release `v1.0.0-beta.3`, `"FMX1"` ABI ([DOI](https://doi.org/10.5281/zenodo.25446058)).
 - [fermix-formal](https://github.com/fermix-lang/fermix-formal): Lean 4 specifications and proofs tracking the implementation.
 - [fermix-wheels](https://github.com/fermix-lang/fermix-wheels): Pure-Fermix systems infrastructure wheels.
 - [fermix-os](https://github.com/fermix-lang/fermix-os): Bare-metal `x86_64` OS kernel experiments in Fermix.
 
 ### Research Archive and Standalone
 
-- [aixiv-research](https://github.com/androidpoeple-research-bot/aixiv-research): Archived papers (25 entries total, 13 with Zenodo DOIs in the [shared DOI catalog](#doi-catalog)), verification scripts, and formalized license records ([methodology DOI](https://doi.org/10.5281/zenodo.25470295) · [license DOI](https://doi.org/10.5281/zenodo.25470287))[^3].
+- [aixiv-research](https://github.com/androidpoeple-research-bot/aixiv-research): Archived papers (28 entries total, 14 with Zenodo DOIs in the [shared DOI catalog](#doi-catalog)), verification scripts, and formalized license records ([methodology DOI](https://doi.org/10.5281/zenodo.25470295) · [license DOI](https://doi.org/10.5281/zenodo.25470287))[^3].
 - [mahler32](https://github.com/3y3y3y-huaiji/mahler32): Standalone research repository (`aiXiv:2611.03037` · [DOI](https://doi.org/10.5281/zenodo.24491264)).
 
 ### Merged Upstream PRs
@@ -115,7 +116,7 @@ Repository conventions, review logs, and license boundaries live next to the wor
 - **Doc Tavern**[^4]: [SSOT (v4.1)](https://github.com/fermix-lang/.github/blob/main/governance/doc-tavern/README.md) · [Qedium archive](https://github.com/Qedium/lean-init-ide/discussions/categories/doc-tavern-%E6%96%87%E6%A1%A3%E9%85%92%E9%A6%86) · [fermix discussions](https://github.com/fermix-lang/fermix/discussions)
 - **Agent & license files**: [`aixiv-research/AGENTS.md`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/main/AGENTS.md) · [`LICENSE.md` (Open Ladder)](https://github.com/androidpoeple-research-bot/aixiv-research/blob/main/LICENSE.md) · [`OpenLadderDeontic.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/main/docs/license/OpenLadderDeontic.lean)
 
-Generated from repository data; last synced `2026-12-27`[^5].
+Generated from repository data; last synced `2026-12-28`[^5].
 
 </details>
 

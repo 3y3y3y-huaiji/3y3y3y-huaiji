@@ -1,7 +1,7 @@
 {
   "ssot_repo": "androidpoeple-research-bot/aixiv-research",
   "ssot_branch": "main",
-  "fetched_at": "2026-12-27",
+  "fetched_at": "2026-12-28",
   "papers": [
     {
       "slug": "2026-12-anti-ramsey-partition-exact",
@@ -60,6 +60,14 @@
       "repository_url": null
     },
     {
+      "slug": "2026-12-dihedral-gram-replica-limit",
+      "title": "Dihedral-Gram Multi-Entropy Replica Limit & Continuity",
+      "date": "2026-12",
+      "aixiv_id": null,
+      "zenodo_doi": null,
+      "repository_url": null
+    },
+    {
       "slug": "2026-12-double-mycielskian-classification",
       "title": "1-Mono-2-Colorability of Double Generalized Mycielskians",
       "date": "2026-12",
@@ -80,7 +88,7 @@
       "title": "Exact Rational SOS Certificates for Frustrated Magnets",
       "date": "2026-12",
       "aixiv_id": "2612.03473",
-      "zenodo_doi": null,
+      "zenodo_doi": "10.5281/zenodo.25692779",
       "repository_url": null
     },
     {
@@ -140,6 +148,14 @@
       "repository_url": "https://github.com/androidpoeple-research-bot/aixiv-research/tree/main/papers/2026-12-mycielskian-alternating-odd-cycles"
     },
     {
+      "slug": "2026-12-mycielskian-goodness-threshold",
+      "title": "Goodness Threshold & Odd-Girth Separation in Generalized Mycielskians",
+      "date": "2026-12",
+      "aixiv_id": null,
+      "zenodo_doi": null,
+      "repository_url": "https://github.com/androidpoeple-research-bot/aixiv-research/tree/main/papers/2026-12-mycielskian-goodness-threshold"
+    },
+    {
       "slug": "2026-12-nonabelian-gram-multientropy",
       "title": "Non-Abelian Dihedral-Gram Multi-Entropy & Dicyclic Bounds",
       "date": "2026-12",
@@ -186,6 +202,14 @@
       "aixiv_id": "2612.03230",
       "zenodo_doi": "10.5281/zenodo.25583171",
       "repository_url": null
+    },
+    {
+      "slug": "2026-12-skew-doubling-c4-rigidity",
+      "title": "Exact 4-Cycle Decomposition & 2^(4m-1)-Adic Tower for Skew-Doubled Tournaments",
+      "date": "2026-12",
+      "aixiv_id": null,
+      "zenodo_doi": null,
+      "repository_url": "https://github.com/androidpoeple-research-bot/aixiv-research/tree/main/papers/2026-12-skew-doubling-c4-rigidity"
     },
     {
       "slug": "2026-12-triangular-j1j2-hex7",

@@ -1,7 +1,7 @@
 {
   "release_repo": "fermix-lang/fermix",
-  "latest_release_tag": "v1.0.0-beta.2",
-  "fetched_at": "2026-12-27",
+  "latest_release_tag": "v1.0.0-beta.3",
+  "fetched_at": "2026-12-28",
   "upstream_prs": [
     {
       "repo": "leanprover-community/mathlib4",
