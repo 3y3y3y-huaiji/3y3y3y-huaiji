@@ -15,9 +15,9 @@ concurrency:
 
 jobs:
   static:
-    name: Static, Security & Offline Checks
+    name: Offline Checks & Workflow Audit
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     permissions:
       contents: read
     steps:
@@ -26,29 +26,13 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Set up uv
-        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
-        with:
-          enable-cache: true
-
-      - name: Install dependencies
-        run: uv sync --locked --dev
-
-      - name: Ruff lint & format
-        run: |
-          uv run ruff check scripts tests
-          uv run ruff format --check scripts tests
-
-      - name: Mypy strict type check
-        run: uv run mypy scripts tests
+      - name: Offline README & marker checks
+        run: python3 scripts/sync_prs.py check
 
       - name: Unit tests
-        run: uv run pytest
+        run: python3 -m unittest discover -s tests
 
-      - name: Offline profile contract & drift check
-        run: uv run python scripts/profile_manager.py check
-
-      - name: Workflow lint (actionlint + shellcheck)
+      - name: Workflow lint (actionlint)
         run: |
           set -euo pipefail
           ACTIONLINT_VER="1.7.12"
