@@ -1,0 +1,31 @@
+# Curated allowlist of external upstream PRs synced into README.md
+# between <!-- START:MERGED_PRS --> and <!-- END:MERGED_PRS -->.
+
+bors_repos = ["leanprover-community/mathlib4"]
+
+retired_denylist = [
+  "RH Triage Board",
+  "miniz#430",
+  "mjson#83",
+  "MicrosoftRewardsWebsite",
+  "AUTO:",
+  "我既不是科班工程师",
+  "AI 是无状态函数",
+  "3y3y3y-huaiji/3y3y3y-huaiji/discussions",
+]
+
+[[upstream_prs]]
+repo = "ibireme/yyjson"
+number = 339
+
+[[upstream_prs]]
+repo = "ludocode/mpack"
+number = 132
+
+[[upstream_prs]]
+repo = "leanprover-community/mathlib4"
+number = 44798
+
+[[upstream_prs]]
+repo = "leanprover-community/mathlib4"
+number = 44634
